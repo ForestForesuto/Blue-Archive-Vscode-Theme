@@ -1,0 +1,11 @@
+{
+  "workbench.colorTheme": "Hennnachoco Blue Archive (Dark)",
+  "editor.minimap.enabled": true,
+  "editor.renderWhitespace": "boundary",
+  "editor.guides.indentation": true,
+  "editor.bracketPairColorization.enabled": true,
+  "files.associations": {
+    "COMMIT_EDITMSG": "git-commit",
+    "rebase-todo": "git-rebase"
+  }
+}

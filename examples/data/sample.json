@@ -1,0 +1,32 @@
+{
+  "name": "Hennnachoco Blue Archive (Dark)",
+  "version": "1.0.0",
+  "type": "dark",
+  "editor": {
+    "background": "#171B36",
+    "foreground": "#E9DAF5"
+  },
+  "syntaxColors": {
+    "comment": "#9BA9C9",
+    "keyword": "#82B1FF",
+    "functionDeclaration": "#79D7F2",
+    "functionCall": "#D6A0F5",
+    "type": "#70D6C2",
+    "property": "#82B1FF",
+    "parameter": "#A8DCCB",
+    "variable": "#E8EDF7",
+    "string": "#F2A6B8",
+    "number": "#FFB86C",
+    "constant": "#F58BCB",
+    "decorator": "#FFAA80",
+    "operator": "#C4CBD8",
+    "punctuation": "#A3AEC4"
+  },
+  "features": [
+    "indigo-workbench",
+    "multi-language-textmate-scopes",
+    "semantic-highlighting",
+    "version-1.0.0"
+  ],
+  "enabled": true
+}

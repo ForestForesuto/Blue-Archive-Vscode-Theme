@@ -1,0 +1,11 @@
+# Git config syntax preview
+[user]
+    name = Theme Preview
+    email = preview@example.invalid
+
+[core]
+    autocrlf = input
+    editor = code --wait
+
+[diff]
+    colorMoved = true
