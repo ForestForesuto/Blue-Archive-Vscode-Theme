@@ -1,15 +1,24 @@
 {
-  "name": "hennnachoco-blue-archive",
+  "name": "hennnachoco-blue-archive-dark",
   "displayName": "Hennnachoco Blue Archive (Dark)",
-  "description": "A dark Blue Archive-inspired VS Code theme using the supplied indigo and lavender palette, tuned for readability with the Background extension.",
+  "description": "A dark indigo and lavender VS Code color theme inspired by Hennnachoco's Blue Archive artwork, designed to pair with the Background extension.",
   "version": "1.0.0",
-  "publisher": "local-theme",
+  "publisher": "forest",
   "license": "MIT",
+  "author": "Forest",
   "engines": {
     "vscode": "^1.80.0"
   },
   "categories": [
     "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark-theme",
+    "blue-archive",
+    "indigo",
+    "lavender"
   ],
   "contributes": {
     "themes": [
@@ -20,13 +29,6 @@
       }
     ]
   },
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "Forest",
-  "type": "commonjs",
   "dependencies": {
     "generator-code": "^1.12.0",
     "yo": "^7.0.1"
