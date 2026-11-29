@@ -1,0 +1,8 @@
+# Git ignore syntax preview
+node_modules/
+*.vsix
+*.log
+coverage/
+
+# Keep the source examples in the repository.
+!examples/

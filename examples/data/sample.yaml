@@ -1,0 +1,29 @@
+# YAML preview for the 1.0.0 theme.
+theme: &theme
+  name: "Hennnachoco Blue Archive (Dark)"
+  version: "1.0.0"
+  appearance: dark
+  editor:
+    background: "#171B36"
+    foreground: "#E9DAF5"
+  syntax:
+    comment: "#9BA9C9"
+    keyword: "#82B1FF"
+    function: "#79D7F2"
+    type: "#70D6C2"
+    string: "#F2A6B8"
+    number: 255
+    constant: "#F58BCB"
+  typed-value: !!str "YAML tag example"
+  enabled: true
+  tags:
+    - theme
+    - syntax-preview
+    - blue-archive
+
+preview:
+  theme: *theme
+  description: >
+    This sample exercises YAML keys, scalar values, block strings,
+    booleans, numbers, tags, anchors, aliases and sequence punctuation.
+  use-defaults: null

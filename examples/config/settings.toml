@@ -1,0 +1,19 @@
+# TOML syntax preview
+[theme]
+name = "Hennnachoco Blue Archive (Dark)"
+version = "1.0.0"
+enabled = true
+opacity = 0.95
+release_date = 2026-11-29
+
+[theme.editor]
+background = "#171B36"
+foreground = "#E9DAF5"
+
+[[theme.syntax]]
+name = "keyword"
+color = "#82B1FF"
+
+[[theme.syntax]]
+name = "string"
+color = "#F2A6B8"

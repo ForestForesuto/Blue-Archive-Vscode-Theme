@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE theme-preview>
+<theme-preview name="Hennnachoco Blue Archive (Dark)" version="1.0.0">
+    <palette enabled="true">
+        <color role="background" value="#171B36" />
+        <color role="foreground" value="#E9DAF5" />
+        <color role="keyword" value="#82B1FF">Periwinkle</color>
+    </palette>
+    <description>XML tags, attributes, entities, and doctype preview.</description>
+</theme-preview>

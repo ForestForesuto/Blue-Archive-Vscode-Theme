@@ -1,0 +1,15 @@
+# Docker Compose uses the YAML grammar.
+name: hennnachoco-theme-preview
+
+services:
+  preview:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hennnachoco/theme-preview:1.0.0
+    environment:
+      NODE_ENV: production
+      THEME_VERSION: "1.0.0"
+    ports:
+      - "3000:3000"
+    restart: unless-stopped

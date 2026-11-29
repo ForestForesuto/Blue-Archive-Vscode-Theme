@@ -1,0 +1,11 @@
+{
+  // JSONC preview: comments are styled separately from JSON strings.
+  "name": "Hennnachoco Blue Archive (Dark)",
+  "version": "1.0.0",
+  "enabled": true,
+  "optionalValue": null,
+  "editor": {
+    "background": "#171B36",
+    "foreground": "#E9DAF5"
+  },
+}
