@@ -14,5 +14,6 @@ Initial complete release of **Hennnachoco Blue Archive (Dark)**.
 - Defines distinct Git Explorer and Source Control decorations for normal, untracked, added, modified, ignored, deleted, renamed, staged, conflicting, and submodule resources.
 - Provides distinct error, warning, information, and hint diagnostic colors. Editor diagnostics use the normal squiggly underline without a colored error-text background fill or error-box border.
 - Supports optional use with the VS Code Background extension. The theme package does not bundle or redistribute the referenced artwork or a wallpaper image.
-- Includes preview examples, Extension Development Host launch configuration, installation and activation instructions, screenshot placeholders, troubleshooting guidance, and artist/artwork attribution placeholders.
-- Distributed under the MIT License. The theme was originally created for personal use and is an unofficial fan-made project.
+- Includes two ordered theme screenshots, artist and artwork attribution, installation and activation instructions, Git and diagnostic color references, language-scope coverage, troubleshooting guidance, and source-project preview examples.
+- Provides a reproducible source-packaging workflow: `@vscode/vsce` is a development-only dependency, and `npm run package` builds the `.vsix` locally without requiring a global VSCE installation. The repository metadata allows VSCE to resolve relative links in the README. Preview examples and development files remain in the source repository and are excluded from the VSIX.
+- Distributed under the MIT License. The theme was originally created for personal use and is an unofficial fan-made project; future updates, fixes, compatibility work, and support are not guaranteed.

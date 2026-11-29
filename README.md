@@ -1,6 +1,6 @@
 # Hennnachoco Blue Archive (Dark)
 
-A dark Visual Studio Code color theme inspired by *Blue Archive* artwork. The palette combines deep indigo editor surfaces with blue, periwinkle, lavender, cyan, mint, peach, and pink accents.
+A dark Visual Studio Code color theme inspired by Hennnachoco's *Blue Archive* artwork. The palette combines deep indigo editor surfaces with blue, periwinkle, lavender, cyan, mint, peach, and pink accents.
 
 This theme was originally created for my **personal use**. I wanted a VS Code workspace with a dark indigo palette and syntax colors that suited the artwork I was using as visual inspiration. It is shared as an independent, fan-made color theme. Because this is a personal project, **future updates, bug fixes, compatibility updates, and support are not guaranteed**. There is no promised maintenance or release schedule.
 
@@ -40,8 +40,9 @@ The artwork itself is not included in this theme package. The optional backgroun
 ## Requirements
 
 - Visual Studio Code **1.80.0 or later** (`package.json` declares `^1.80.0`).
-- Git is optional. Git file-state colors appear when the opened folder is a Git repository and VS Code's Git integration is enabled.
-- Node.js/npm and `@vscode/vsce` are only needed when packaging the project as a `.vsix` file. They are not needed to use an already-built VSIX.
+- Git is optional. Git file-state colors appear when the opened folder is a Git repository and VS Code's built-in Git integration is enabled.
+- **To install an already-built `.vsix`:** Visual Studio Code is sufficient. Node.js and npm are not required.
+- **To preview or package the source project:** install Node.js (which includes npm). The project uses the local development dependency `@vscode/vsce`; a global VSCE installation is not required.
 - The optional Background extension is separate from this theme.
 
 ## Install and enable the theme
@@ -61,34 +62,37 @@ Use this method when you have downloaded or cloned the project source.
 
 The development preview runs the theme directly from the project folder; it does not install it permanently in your regular VS Code profile.
 
-### Option B: Package and install a VSIX
+### Option B: Build and install a VSIX from the source project
 
-Use this method to install the theme into your normal VS Code profile.
+Use this method when you want to create the installable extension package yourself. The project already includes `@vscode/vsce` as a local development dependency and provides an npm script, so you do **not** need to install VSCE globally.
 
-1. Open a terminal in the project folder.
-2. Install the VS Code Extension Manager if it is not already installed:
+1. Install Node.js, which includes npm.
+2. Open the extracted or cloned project folder in VS Code. Make sure it is the folder containing `package.json`.
+3. Open the integrated terminal in that folder.
+4. Install the project's development dependencies:
 
-   ```bash
-   npm install --global @vscode/vsce
+   ```powershell
+   npm install
    ```
 
-3. Package the extension:
+5. Create the VSIX package:
 
-   ```bash
-   vsce package
+   ```powershell
+   npm run package
    ```
 
-4. In VS Code, open the Command Palette (`Ctrl+Shift+P`).
-5. Run **Extensions: Install from VSIX...**.
-6. Select the generated `hennnachoco-blue-archive-dark-1.0.0.vsix` file.
-7. Reload VS Code if prompted.
-8. Open **Preferences: Color Theme** and select **Hennnachoco Blue Archive (Dark)**.
+6. The generated file will be named `hennnachoco-blue-archive-dark-1.0.0.vsix` and will appear in the project folder.
+7. In VS Code, open the Command Palette (`Ctrl+Shift+P`) and run **Extensions: Install from VSIX...**.
+8. Select the generated `.vsix` file and reload VS Code if prompted.
+9. Open **Preferences: Color Theme** and select **Hennnachoco Blue Archive (Dark)**.
 
-You can also install the generated package from a terminal with:
+You can also install the generated package from PowerShell with:
 
-```bash
-code --install-extension ./hennnachoco-blue-archive-dark-1.0.0.vsix
+```powershell
+code --install-extension .\hennnachoco-blue-archive-dark-1.0.0.vsix
 ```
+
+The `package` script runs `vsce package --no-dependencies`. This theme has no runtime Node.js dependencies, so the VSIX contains the extension metadata, README, license, and theme JSON rather than the source project's development tools. Preview examples and development configuration remain in the source repository and are excluded from the VSIX.
 
 ### Option C: Select the theme after installation
 
@@ -206,7 +210,7 @@ Semantic highlighting depends on the active language server or extension providi
 
 ## Preview examples
 
-The `examples/` directory contains source and configuration files that exercise the language and scope groups listed above. To preview them, use the **Preview Hennnachoco Blue Archive (Dark)** launch configuration and open the files in the Extension Development Host. See [`examples/README.md`](examples/README.md) and [`examples/NOTES.md`](examples/NOTES.md) for the preview workflow and per-file notes.
+The `examples/` directory contains source and configuration files that exercise the language and scope groups listed above. To preview them, use the **Preview Hennnachoco Blue Archive (Dark)** launch configuration and open the files in the Extension Development Host. See [`examples/README.md`](examples/README.md) and [`examples/NOTES.md`](examples/NOTES.md) for the preview workflow and per-file notes. To create an installable VSIX from the source project, use `npm install` followed by `npm run package` as described above.
 
 Some language grammars are built into VS Code; others may require an extension. A theme colors scopes provided by a grammar and does not install that grammar.
 
@@ -220,8 +224,8 @@ Some language grammars are built into VS Code; others may require an extension. 
 
 ## Project structure
 
-- `package.json` defines extension metadata and the theme contribution.
-- `package-lock.json` locks the project package metadata.
+- `package.json` defines extension metadata, the repository URL, the theme contribution, and the source-packaging script.
+- `package-lock.json` locks the development dependency tree used to package the project.
 - `themes/hennnachoco-blue-archive-color-theme.json` is the source of truth for all workbench colors, TextMate scopes, and semantic token colors.
 - `examples/` contains preview files mapped to the scope groups above. They are maintained in the source repository and excluded from the packaged VSIX.
 - `.vscode/launch.json` provides the Extension Development Host preview configuration.
